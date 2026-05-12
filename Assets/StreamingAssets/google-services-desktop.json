@@ -1,0 +1,185 @@
+{
+  "project_info": {
+    "project_number": "319421351308",
+    "firebase_url": "https://benimprojem-54d48-default-rtdb.firebaseio.com",
+    "project_id": "benimprojem-54d48",
+    "storage_bucket": "benimprojem-54d48.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319421351308:android:1c3626b56ee9d06cf742a9",
+        "android_client_info": {
+          "package_name": "com.BothDeveloper.EarnMoney"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNNX9fs3-MnwDCHP1chmZenoGTd-zsm-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319421351308:android:086a97a1eb7c8468f742a9",
+        "android_client_info": {
+          "package_name": "com.BothDeveloper.RaceKing"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNNX9fs3-MnwDCHP1chmZenoGTd-zsm-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319421351308:android:528929c4580d5ba4f742a9",
+        "android_client_info": {
+          "package_name": "com.NinjaGamer.CarArFoundation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNNX9fs3-MnwDCHP1chmZenoGTd-zsm-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319421351308:android:257ea2fa7792ac3ef742a9",
+        "android_client_info": {
+          "package_name": "com.NinjaGamer.FootballPlayers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNNX9fs3-MnwDCHP1chmZenoGTd-zsm-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319421351308:android:bcd48df80f8020cbf742a9",
+        "android_client_info": {
+          "package_name": "com.NinjaGamer.StrongTowerDefense"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNNX9fs3-MnwDCHP1chmZenoGTd-zsm-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319421351308:android:ea615c0a5d79b34af742a9",
+        "android_client_info": {
+          "package_name": "com.moneycompany.EarnMoney"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNNX9fs3-MnwDCHP1chmZenoGTd-zsm-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "319421351308-ie92pm1ftnrf19d58tkmn90gclaq8df0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
